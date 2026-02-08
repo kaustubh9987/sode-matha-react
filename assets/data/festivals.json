@@ -1,0 +1,10 @@
+{
+  "festivals": [
+    { "date": "2024-05-01", "name": "Akshaya Tritiya" },
+    { "date": "2024-05-02", "name": "Narasimha Jayanti" },
+    { "date": "2024-05-15", "name": "Vaisakha Purnima" },
+    { "date": "2024-05-30", "name": "Vatasavitri Vratam" },
+    { "date": "2024-06-10", "name": "Ganga Dussehra" },
+    { "date": "2024-06-21", "name": "Yoga Day" }
+  ]
+}
